@@ -1,0 +1,197 @@
+/**
+ * Estilos para o Painel Administrativo do Simple Chat
+ */
+
+.simple-chat-admin {
+    max-width: 1200px;
+}
+
+/* Header e Cards de Estatísticas */
+.chat-admin-header {
+    margin: 20px 0;
+}
+
+.chat-admin-stats-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.04);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.stat-card h3 {
+    margin: 0 0 10px;
+    font-size: 14px;
+    color: #50575e;
+    font-weight: 600;
+}
+
+.stat-card .stat-number {
+    font-size: 32px;
+    font-weight: 300;
+    color: #2271b1;
+    margin: 0;
+    line-height: 1;
+}
+
+/* Grid de Funcionalidades */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.feature-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e2e4e7;
+    text-align: center;
+}
+
+.feature-card .dashicons {
+    font-size: 32px;
+    width: 32px;
+    height: 32px;
+    margin-bottom: 10px;
+    color: #2271b1;
+}
+
+.feature-card h3 {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.feature-card p {
+    color: #646970;
+    margin: 0;
+}
+
+/* Área de Teste */
+.chat-admin-test {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ccd0d4;
+    border-left: 4px solid #2271b1;
+    margin: 20px 0;
+}
+
+#testResult {
+    padding: 10px;
+    margin-top: 10px;
+    background: #f0f6fc;
+    border: 1px solid #c5d9ed;
+    display: none;
+}
+
+#testResult.success {
+    background: #edfaef;
+    border-color: #c3e6cb;
+    color: #155724;
+    display: block;
+}
+
+#testResult.error {
+    background: #fbeaea;
+    border-color: #f5c6cb;
+    color: #721c24;
+    display: block;
+}
+
+/* Shortcode Info */
+.chat-admin-shortcode {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ccd0d4;
+    margin-top: 20px;
+}
+
+.chat-admin-shortcode code {
+    background: #f0f0f1;
+    padding: 5px 10px;
+    display: block;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+/* Estatísticas */
+.stats-overview {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-box {
+    background: white;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.stat-box h3 {
+    margin: 0;
+    color: #666;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.stat-box .big-number {
+    font-size: 36px;
+    font-weight: bold;
+    color: #2271b1;
+    margin: 10px 0 0;
+}
+
+.stats-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stats-column {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.activity-bar {
+    height: 20px;
+    background: #2271b1;
+    border-radius: 2px;
+    min-width: 1px;
+}
+
+/* Tabs */
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* Responsividade */
+@media (max-width: 782px) {
+    .stats-overview {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .stats-row {
+        flex-direction: column;
+    }
+}
