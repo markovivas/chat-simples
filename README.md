@@ -65,4 +65,4 @@ Acesse o menu **Simple Chat** no painel administrativo para gerenciar o plugin:
 
 *   WordPress 5.0 ou superior.
 *   PHP 7.0 ou superior.
-*   Os usuários precisam estar logados para utilizar o chat.
+*   Os usuários precisam estar logados para utilizar esse chat.
